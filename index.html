@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ник, проекты</title>
+<meta name="description" content="Мои открытые проекты: приложения и игры. Выбери, скопируй команду и запусти у себя.">
+<meta name="theme-color" content="#0d1117">
+<meta property="og:title" content="Ник, проекты">
+<meta property="og:description" content="Приложения и игры. Выбери, скопируй команду и запусти у себя.">
+<meta property="og:image" content="https://nicksttar.github.io/static/og.png">
+<meta property="og:url" content="https://nicksttar.github.io/">
+<link rel="icon" href="static/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <a class="name" href="#top">nicksttar</a>
+  <nav>
+    <a href="#projects" data-t="navProjects">Проекты</a>
+    <a href="#setup" data-t="navSetup">Как запустить</a>
+    <a href="#contact" data-t="navContact">Написать</a>
+  </nav>
+  <div class="controls">
+    <div class="os" role="group" aria-label="OS">
+      <button type="button" data-os="win">Windows</button>
+      <button type="button" data-os="unix">macOS<span class="wide"> / Linux</span></button>
+    </div>
+    <select id="lang" aria-label="Language">
+      <option value="ru">RU</option><option value="uk">UK</option><option value="en">EN</option><option value="de">DE</option>
+    </select>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <h1 data-t="h1">Привет, я Ник</h1>
+    <p class="lede" data-t="lede">Пишу код и вайбкожу: приложения и игры. Всё, что ниже, открыто. Выбери проект, скопируй команду и запусти у себя.</p>
+    <div class="term">
+      <div id="picker" role="group" data-aria="pick"></div>
+      <div id="picked"></div>
+    </div>
+  </section>
+
+  <section id="projects">
+    <h2 data-t="projects">Проекты</h2>
+    <div id="apps"></div>
+    <h2 class="second" data-t="scripts" hidden>Боты и скрипты на Python</h2>
+    <div id="scripts"></div>
+    <noscript><p>Без JavaScript команды не покажутся. Весь код лежит на <a href="https://github.com/nicksttar?tab=repositories">GitHub</a>.</p></noscript>
+  </section>
+
+  <section id="setup">
+    <h2 data-t="setup">Первый раз в терминале?</h2>
+    <ol id="steps"></ol>
+    <div id="tools"></div>
+  </section>
+
+  <section id="contact">
+    <h2 data-t="contact">Хочешь такое же под себя?</h2>
+    <p data-t="contactText">Сайт, бот, приложение или что-то с AI. Напиши, что нужно, и обсудим. Если проект не запустился, тоже пиши, разберёмся.</p>
+    <ul>
+      <li><a href="https://t.me/nicksttar" target="_blank" rel="noopener">Telegram</a></li>
+      <li><a href="https://www.instagram.com/nikita_uglanitsa/" target="_blank" rel="noopener">Instagram</a></li>
+      <li><a href="https://github.com/nicksttar" target="_blank" rel="noopener">GitHub</a></li>
+      <li><a href="mailto:nikita.uglanitsa.w@gmail.com">nikita.uglanitsa.w@gmail.com</a></li>
+    </ul>
+  </section>
+</main>
+<div id="status" class="sr" role="status"></div>
+<script src="projects.js"></script>
+<script src="translations.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
